@@ -64,27 +64,29 @@ The project includes visualizations for:
 - Movie Duration
 - TV Show Seasons
 
-- ## Sample Visualizations
 
-# Movies vs TV Shows
+## Sample Visualizations
 
-[Movies vs TV Shows](images/movies_vs_tvshows.png)
+### Movies vs TV Shows
 
-# Top 10 Countries
+![Movies vs TV Shows](images/movies_vs_tvshows.png)
 
-[Top 10 Countries](images/top_10_countries.png)
+### Top 10 Countries
 
-# Top 10 Directors
+![Top 10 Countries](images/top_10_countries.png)
 
-[Top 10 Directors](images/top_10_directors.png)
+### Top 10 Directors
 
-# Top 10 Actors
+![Top 10 Directors](images/top_10_directors.png)
 
-[Top 10 Actors](images/top_10_actors.png)
+### Top 10 Actors
 
-# Year-wise Content Additions
+![Top 10 Actors](images/top_10_actors.png)
 
-[Year-wise Content Additions](images/yearwise_content_additions.png)
+### Year-wise Content Additions
+
+![Year-wise Content Additions](images/yearwise_content_additions.png)
+
 
 ---
 
