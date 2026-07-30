@@ -196,6 +196,7 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.xticks(rotation=0)
 # ax.bar_label(ax.containers[0])
 
+# plt.savefig("movies_vs_tvshows.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -207,12 +208,13 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.title("Netflix Content Rating Distribution")
 # plt.xlabel("Rating")
 # plt.ylabel("Number of Titles")
-#
+
 # plt.xticks(rotation=45)
 # plt.grid(axis="y")
 # plt.tight_layout()
 # ax.bar_label(ax.containers[0])
 
+# plt.savefig("content_rating_distribution.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -224,11 +226,12 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.title("Top 10 countries by Number of Titles")
 # plt.xlabel("Number of Titles")
 # plt.ylabel("Country")
-#
+
 # plt.grid(axis="x")
 # plt.tight_layout()
 # ax.bar_label(ax.containers[0])
 
+# plt.savefig("top_10_countries.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -240,10 +243,11 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.title("Netflix Content by Release Year")
 # plt.xlabel("Release year")
 # plt.ylabel("Number of releases")
-#
+
 # plt.grid()
 # plt.tight_layout()
 
+# plt.savefig("release_year_distribution.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -255,10 +259,11 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.title("Year-wise Netflix Content Additions")
 # plt.xlabel("Year")
 # plt.ylabel("Number of Titles Added")
-#
+
 # plt.grid()
 # plt.tight_layout()
 
+# plt.savefig("yearwise_content_additions.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -270,12 +275,13 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.title("Month-wise Netflix Content Additions")
 # plt.xlabel("Month")
 # plt.ylabel("Number of Titles Added")
-#
+
 # plt.xticks(rotation=45)
 # plt.grid(axis="y")
 # plt.tight_layout()
 # ax.bar_label(ax.containers[0])
 
+# plt.savefig("monthwise_content_additions.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -287,11 +293,12 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.title("Top 10 Directors by number of Titles")
 # plt.xlabel("Number of Titles")
 # plt.ylabel("Director")
-#
+
 # plt.grid(axis="x")
 # plt.tight_layout()
 # ax.bar_label(ax.containers[0])
 
+# plt.savefig("top_10_directors.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -301,15 +308,16 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # actors = df[df["cast"] != "Not Available"]["cast"].str.split(", ").explode()
 
 # ax=actors.value_counts().head(10).plot(kind="barh", color="steelblue")
-#
+
 # plt.title("Top 10 Actors by Number of Titles")
 # plt.xlabel("Number of Titles")
 # plt.ylabel("Actor")
-#
+
 # plt.grid(axis="x")
 # plt.tight_layout()
 # ax.bar_label(ax.containers[0])
 
+# plt.savefig("top_10_actors.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -321,12 +329,13 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.title("Top 10 Movie Durations")
 # plt.xlabel("Duration")
 # plt.ylabel("Number of Movies")
-#
+
 # plt.xticks(rotation=45)
 # plt.grid(axis="y")
 # plt.tight_layout()
 # ax.bar_label(ax.containers[0])
 
+# plt.savefig("movie_duration_distribution.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ------------------------------------------
@@ -344,6 +353,7 @@ df.to_csv("netflix_cleaned.csv", index=False)
 # plt.tight_layout()
 # ax.bar_label(ax.containers[0])
 
+# plt.savefig("tv_show_seasons_distribution.png", dpi=300, bbox_inches="tight")
 # plt.show()
 
 # ==========================================
