@@ -79,14 +79,6 @@ The project includes visualizations for:
 
 ![Top 10 Countries](images/top_10_countries.png)
 
-### Top 10 Directors
-
-![Top 10 Directors](images/top_10_directors.png)
-
-### Top 10 Actors
-
-![Top 10 Actors](images/top_10_actors.png)
-
 
 ---
 
