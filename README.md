@@ -71,6 +71,10 @@ The project includes visualizations for:
 
 ![Movies vs TV Shows](images/movies_vs_tvshows.png)
 
+### Content Rating Distribution
+
+![Content Rating Distribution](images/content_rating_distribution.png)
+
 ### Top 10 Countries
 
 ![Top 10 Countries](images/top_10_countries.png)
@@ -82,10 +86,6 @@ The project includes visualizations for:
 ### Top 10 Actors
 
 ![Top 10 Actors](images/top_10_actors.png)
-
-### Year-wise Content Additions
-
-![Year-wise Content Additions](images/yearwise_content_additions.png)
 
 
 ---
